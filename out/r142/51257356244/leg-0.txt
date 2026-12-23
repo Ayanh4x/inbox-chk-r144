@@ -1,0 +1,5 @@
+META leg=0 n=3 total=3 ip=52.242.242.177 start=05:34:01Z
+RES {"i": 0, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"545bmf\u00c3\u00a7z\"', 7, 9, 'ordinal not in range(128)')", "d": 2.59}
+RES {"i": 1, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"$0YtU$U3\u00c3\\x9103\"', 9, 11, 'ordinal not in range(128)')", "d": 2.6}
+RES {"i": 2, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"$\u00c2\u00a3xyj0hnny3\"', 2, 4, 'ordinal not in range(128)')", "d": 2.24}
+DONE leg=0 n=3 el=7.5 at=05:34:09Z
